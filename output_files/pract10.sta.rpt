@@ -1,0 +1,1215 @@
+TimeQuest Timing Analyzer report for pract10
+Thu Nov 30 17:36:48 2023
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. TimeQuest Timing Analyzer Summary
+  3. Parallel Compilation
+  4. Clocks
+  5. Slow Model Fmax Summary
+  6. Slow Model Setup Summary
+  7. Slow Model Hold Summary
+  8. Slow Model Recovery Summary
+  9. Slow Model Removal Summary
+ 10. Slow Model Minimum Pulse Width Summary
+ 11. Slow Model Setup: 'clk'
+ 12. Slow Model Hold: 'clk'
+ 13. Slow Model Minimum Pulse Width: 'clk'
+ 14. Setup Times
+ 15. Hold Times
+ 16. Clock to Output Times
+ 17. Minimum Clock to Output Times
+ 18. Propagation Delay
+ 19. Minimum Propagation Delay
+ 20. Fast Model Setup Summary
+ 21. Fast Model Hold Summary
+ 22. Fast Model Recovery Summary
+ 23. Fast Model Removal Summary
+ 24. Fast Model Minimum Pulse Width Summary
+ 25. Fast Model Setup: 'clk'
+ 26. Fast Model Hold: 'clk'
+ 27. Fast Model Minimum Pulse Width: 'clk'
+ 28. Setup Times
+ 29. Hold Times
+ 30. Clock to Output Times
+ 31. Minimum Clock to Output Times
+ 32. Propagation Delay
+ 33. Minimum Propagation Delay
+ 34. Multicorner Timing Analysis Summary
+ 35. Setup Times
+ 36. Hold Times
+ 37. Clock to Output Times
+ 38. Minimum Clock to Output Times
+ 39. Progagation Delay
+ 40. Minimum Progagation Delay
+ 41. Setup Transfers
+ 42. Hold Transfers
+ 43. Report TCCS
+ 44. Report RSKM
+ 45. Unconstrained Paths
+ 46. TimeQuest Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++----------------------------------------------------------------------------------------+
+; TimeQuest Timing Analyzer Summary                                                      ;
++--------------------+-------------------------------------------------------------------+
+; Quartus II Version ; Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition ;
+; Revision Name      ; pract10                                                           ;
+; Device Family      ; Cyclone II                                                        ;
+; Device Name        ; EP2C20F484C7                                                      ;
+; Timing Models      ; Final                                                             ;
+; Delay Model        ; Combined                                                          ;
+; Rise/Fall Delays   ; Unavailable                                                       ;
++--------------------+-------------------------------------------------------------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 16     ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clocks                                                                                                                                                                          ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+; Clock Name ; Type ; Period ; Frequency  ; Rise  ; Fall  ; Duty Cycle ; Divide by ; Multiply by ; Phase ; Offset ; Edge List ; Edge Shift ; Inverted ; Master ; Source ; Targets ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+; clk        ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { clk } ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+
+
++--------------------------------------------------+
+; Slow Model Fmax Summary                          ;
++------------+-----------------+------------+------+
+; Fmax       ; Restricted Fmax ; Clock Name ; Note ;
++------------+-----------------+------------+------+
+; 211.06 MHz ; 211.06 MHz      ; clk        ;      ;
++------------+-----------------+------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++--------------------------------+
+; Slow Model Setup Summary       ;
++-------+--------+---------------+
+; Clock ; Slack  ; End Point TNS ;
++-------+--------+---------------+
+; clk   ; -3.738 ; -28.185       ;
++-------+--------+---------------+
+
+
++-------------------------------+
+; Slow Model Hold Summary       ;
++-------+-------+---------------+
+; Clock ; Slack ; End Point TNS ;
++-------+-------+---------------+
+; clk   ; 0.770 ; 0.000         ;
++-------+-------+---------------+
+
+
+-------------------------------
+; Slow Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Slow Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
++----------------------------------------+
+; Slow Model Minimum Pulse Width Summary ;
++-------+--------+-----------------------+
+; Clock ; Slack  ; End Point TNS         ;
++-------+--------+-----------------------+
+; clk   ; -1.631 ; -16.295               ;
++-------+--------+-----------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Setup: 'clk'                                                                                                                                ;
++--------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                          ; To Node                            ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; -3.738 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.776      ;
+; -3.658 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.696      ;
+; -3.649 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.687      ;
+; -3.583 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.621      ;
+; -3.578 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.616      ;
+; -3.569 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.607      ;
+; -3.554 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.592      ;
+; -3.503 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.541      ;
+; -3.498 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.536      ;
+; -3.489 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.527      ;
+; -3.474 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.512      ;
+; -3.423 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.461      ;
+; -3.418 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.456      ;
+; -3.417 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.455      ;
+; -3.417 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.455      ;
+; -3.417 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.455      ;
+; -3.413 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.451      ;
+; -3.409 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.447      ;
+; -3.394 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.432      ;
+; -3.393 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.431      ;
+; -3.343 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.381      ;
+; -3.333 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.371      ;
+; -3.329 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.367      ;
+; -3.328 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.366      ;
+; -3.328 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.366      ;
+; -3.328 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.366      ;
+; -3.314 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.352      ;
+; -3.313 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.351      ;
+; -3.312 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.350      ;
+; -3.263 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.301      ;
+; -3.262 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.300      ;
+; -3.262 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.300      ;
+; -3.262 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.300      ;
+; -3.253 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.291      ;
+; -3.234 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.272      ;
+; -3.233 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.271      ;
+; -3.233 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.271      ;
+; -3.233 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.271      ;
+; -3.233 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.271      ;
+; -3.232 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.270      ;
+; -3.173 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.211      ;
+; -3.153 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.191      ;
+; -3.152 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.190      ;
+; -3.093 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.131      ;
+; -3.092 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.130      ;
+; -3.092 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.130      ;
+; -3.092 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.130      ;
+; -3.073 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.111      ;
+; -3.072 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.110      ;
+; -3.072 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.110      ;
+; -3.072 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.110      ;
+; -3.072 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.110      ;
+; -3.014 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.052      ;
+; -3.014 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.052      ;
+; -3.014 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.052      ;
+; -3.014 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.000      ; 4.052      ;
+; -2.672 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.000      ; 3.710      ;
+; -2.614 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.000      ; 3.652      ;
+; -2.614 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.000      ; 3.652      ;
+; -2.614 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.000      ; 3.652      ;
+; -2.614 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.000      ; 3.652      ;
+; -2.614 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.000      ; 3.652      ;
+; -2.614 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.000      ; 3.652      ;
+; -2.614 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.000      ; 3.652      ;
+; -2.083 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.001      ; 3.122      ;
+; -2.003 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.001      ; 3.042      ;
+; -1.978 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.001      ; 3.017      ;
+; -1.923 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.001      ; 2.962      ;
+; -1.898 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.001      ; 2.937      ;
+; -1.850 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.001      ; 2.889      ;
+; -1.850 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.001      ; 2.889      ;
+; -1.850 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.001      ; 2.889      ;
+; -1.850 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.001      ; 2.889      ;
+; -1.850 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.001      ; 2.889      ;
+; -1.818 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.001      ; 2.857      ;
+; -1.812 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.001      ; 2.851      ;
+; -1.812 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.001      ; 2.851      ;
+; -1.812 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.001      ; 2.851      ;
+; -1.812 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.001      ; 2.851      ;
+; -1.812 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.001      ; 2.851      ;
+; -0.026 ; DetectorFlanco:i2|estado_act.Esp1  ; DetectorFlanco:i2|estado_act.Pulso ; clk          ; clk         ; 1.000        ; 0.000      ; 1.064      ;
+; -0.018 ; DetectorFlanco:i1|estado_act.Esp1  ; DetectorFlanco:i1|estado_act.Pulso ; clk          ; clk         ; 1.000        ; 0.000      ; 1.056      ;
++--------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Hold: 'clk'                                                                                                                                ;
++-------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                          ; To Node                            ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.770 ; DetectorFlanco:i1|estado_act.Esp1  ; DetectorFlanco:i1|estado_act.Pulso ; clk          ; clk         ; 0.000        ; 0.000      ; 1.056      ;
+; 0.778 ; DetectorFlanco:i2|estado_act.Esp1  ; DetectorFlanco:i2|estado_act.Pulso ; clk          ; clk         ; 0.000        ; 0.000      ; 1.064      ;
+; 0.974 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.260      ;
+; 1.029 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.315      ;
+; 1.030 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.316      ;
+; 1.034 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.320      ;
+; 1.214 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.500      ;
+; 1.246 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.532      ;
+; 1.252 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.538      ;
+; 1.258 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.544      ;
+; 1.406 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.692      ;
+; 1.463 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.749      ;
+; 1.464 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.750      ;
+; 1.464 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.750      ;
+; 1.486 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.772      ;
+; 1.543 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.829      ;
+; 1.544 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.830      ;
+; 1.549 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.001      ; 1.836      ;
+; 1.566 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.852      ;
+; 1.623 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.909      ;
+; 1.646 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.932      ;
+; 1.654 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.001      ; 1.941      ;
+; 1.680 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.966      ;
+; 1.682 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.968      ;
+; 1.688 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.974      ;
+; 1.703 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.989      ;
+; 1.726 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.012      ;
+; 1.760 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.046      ;
+; 1.762 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.048      ;
+; 1.768 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.054      ;
+; 1.806 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.092      ;
+; 1.840 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.126      ;
+; 1.842 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.128      ;
+; 1.848 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.134      ;
+; 1.886 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.172      ;
+; 1.896 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.001      ; 2.183      ;
+; 1.897 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.001      ; 2.184      ;
+; 1.897 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.001      ; 2.184      ;
+; 1.898 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.001      ; 2.185      ;
+; 1.898 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.001      ; 2.185      ;
+; 1.898 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.001      ; 2.185      ;
+; 1.920 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.206      ;
+; 1.922 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.208      ;
+; 2.000 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.286      ;
+; 2.001 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.001      ; 2.288      ;
+; 2.002 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.288      ;
+; 2.002 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.001      ; 2.289      ;
+; 2.002 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.001      ; 2.289      ;
+; 2.003 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.001      ; 2.290      ;
+; 2.003 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.001      ; 2.290      ;
+; 2.003 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.001      ; 2.290      ;
+; 2.080 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.366      ;
+; 2.114 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.001      ; 2.401      ;
+; 2.189 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.001      ; 2.476      ;
+; 2.590 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.876      ;
+; 2.591 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.877      ;
+; 2.591 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.877      ;
+; 2.592 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.878      ;
+; 2.592 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.878      ;
+; 2.592 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.000      ; 2.878      ;
+; 2.981 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.267      ;
+; 2.981 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.267      ;
+; 3.103 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.389      ;
+; 3.228 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.514      ;
+; 3.228 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.514      ;
+; 3.228 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.514      ;
+; 3.228 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.514      ;
+; 3.231 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.517      ;
+; 3.231 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.517      ;
+; 3.232 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.518      ;
+; 3.232 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.518      ;
+; 3.232 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.518      ;
+; 3.312 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.598      ;
+; 3.313 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.599      ;
+; 3.313 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.599      ;
+; 3.313 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.599      ;
+; 3.328 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.614      ;
+; 3.364 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.650      ;
+; 3.364 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.650      ;
+; 3.364 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.650      ;
+; 3.464 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.000      ; 3.750      ;
+; 3.743 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.000      ; 4.029      ;
++-------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++---------------------------------------------------------------------------------------------------------------------+
+; Slow Model Minimum Pulse Width: 'clk'                                                                               ;
++--------+--------------+----------------+------------------+-------+------------+------------------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock ; Clock Edge ; Target                             ;
++--------+--------------+----------------+------------------+-------+------------+------------------------------------+
+; -1.631 ; 1.000        ; 2.631          ; Port Rate        ; clk   ; Rise       ; clk                                ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; clk   ; Rise       ; DetectorFlanco:i1|estado_act.Esp1  ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; clk   ; Rise       ; DetectorFlanco:i1|estado_act.Esp1  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; clk   ; Rise       ; DetectorFlanco:i1|estado_act.Pulso ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; clk   ; Rise       ; DetectorFlanco:i1|estado_act.Pulso ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; clk   ; Rise       ; DetectorFlanco:i2|estado_act.Esp1  ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; clk   ; Rise       ; DetectorFlanco:i2|estado_act.Esp1  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; clk   ; Rise       ; DetectorFlanco:i2|estado_act.Pulso ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; clk   ; Rise       ; DetectorFlanco:i2|estado_act.Pulso ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; clk   ; Rise       ; controlaparcamiento:l1|contador[0] ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; clk   ; Rise       ; controlaparcamiento:l1|contador[0] ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; clk   ; Rise       ; controlaparcamiento:l1|contador[1] ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; clk   ; Rise       ; controlaparcamiento:l1|contador[1] ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; clk   ; Rise       ; controlaparcamiento:l1|contador[2] ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; clk   ; Rise       ; controlaparcamiento:l1|contador[2] ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; clk   ; Rise       ; controlaparcamiento:l1|contador[3] ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; clk   ; Rise       ; controlaparcamiento:l1|contador[3] ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; clk   ; Rise       ; controlaparcamiento:l1|contador[4] ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; clk   ; Rise       ; controlaparcamiento:l1|contador[4] ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; clk   ; Rise       ; controlaparcamiento:l1|contador[5] ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; clk   ; Rise       ; controlaparcamiento:l1|contador[5] ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; clk   ; Rise       ; controlaparcamiento:l1|contador[6] ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; clk   ; Rise       ; controlaparcamiento:l1|contador[6] ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; clk   ; Rise       ; controlaparcamiento:l1|contador[7] ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; clk   ; Rise       ; controlaparcamiento:l1|contador[7] ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; clk|combout                        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; clk|combout                        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; clk~clkctrl|inclk[0]               ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; clk~clkctrl|inclk[0]               ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; clk~clkctrl|outclk                 ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; clk~clkctrl|outclk                 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; i1|estado_act.Esp1|clk             ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; i1|estado_act.Esp1|clk             ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; i1|estado_act.Pulso|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; i1|estado_act.Pulso|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; i2|estado_act.Esp1|clk             ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; i2|estado_act.Esp1|clk             ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; i2|estado_act.Pulso|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; i2|estado_act.Pulso|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; l1|contador[0]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; l1|contador[0]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; l1|contador[1]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; l1|contador[1]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; l1|contador[2]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; l1|contador[2]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; l1|contador[3]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; l1|contador[3]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; l1|contador[4]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; l1|contador[4]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; l1|contador[5]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; l1|contador[5]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; l1|contador[6]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; l1|contador[6]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; l1|contador[7]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; l1|contador[7]|clk                 ;
++--------+--------------+----------------+------------------+-------+------------+------------------------------------+
+
+
++-------------------------------------------------------------------------+
+; Setup Times                                                             ;
++-------------+------------+-------+-------+------------+-----------------+
+; Data Port   ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-------------+------------+-------+-------+------------+-----------------+
+; entra_coche ; clk        ; 4.877 ; 4.877 ; Rise       ; clk             ;
+; maxP[*]     ; clk        ; 4.383 ; 4.383 ; Rise       ; clk             ;
+;  maxP[0]    ; clk        ; 4.383 ; 4.383 ; Rise       ; clk             ;
+;  maxP[1]    ; clk        ; 4.047 ; 4.047 ; Rise       ; clk             ;
+;  maxP[2]    ; clk        ; 3.962 ; 3.962 ; Rise       ; clk             ;
+;  maxP[3]    ; clk        ; 4.107 ; 4.107 ; Rise       ; clk             ;
+;  maxP[4]    ; clk        ; 4.199 ; 4.199 ; Rise       ; clk             ;
+;  maxP[5]    ; clk        ; 4.130 ; 4.130 ; Rise       ; clk             ;
+;  maxP[6]    ; clk        ; 3.924 ; 3.924 ; Rise       ; clk             ;
+;  maxP[7]    ; clk        ; 2.626 ; 2.626 ; Rise       ; clk             ;
+; sale_coche  ; clk        ; 4.896 ; 4.896 ; Rise       ; clk             ;
++-------------+------------+-------+-------+------------+-----------------+
+
+
++---------------------------------------------------------------------------+
+; Hold Times                                                                ;
++-------------+------------+--------+--------+------------+-----------------+
+; Data Port   ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-------------+------------+--------+--------+------------+-----------------+
+; entra_coche ; clk        ; -4.626 ; -4.626 ; Rise       ; clk             ;
+; maxP[*]     ; clk        ; -1.197 ; -1.197 ; Rise       ; clk             ;
+;  maxP[0]    ; clk        ; -2.954 ; -2.954 ; Rise       ; clk             ;
+;  maxP[1]    ; clk        ; -2.618 ; -2.618 ; Rise       ; clk             ;
+;  maxP[2]    ; clk        ; -2.533 ; -2.533 ; Rise       ; clk             ;
+;  maxP[3]    ; clk        ; -2.678 ; -2.678 ; Rise       ; clk             ;
+;  maxP[4]    ; clk        ; -2.770 ; -2.770 ; Rise       ; clk             ;
+;  maxP[5]    ; clk        ; -2.701 ; -2.701 ; Rise       ; clk             ;
+;  maxP[6]    ; clk        ; -2.495 ; -2.495 ; Rise       ; clk             ;
+;  maxP[7]    ; clk        ; -1.197 ; -1.197 ; Rise       ; clk             ;
+; sale_coche  ; clk        ; -4.648 ; -4.648 ; Rise       ; clk             ;
++-------------+------------+--------+--------+------------+-----------------+
+
+
++-----------------------------------------------------------------------------+
+; Clock to Output Times                                                       ;
++---------------+------------+--------+--------+------------+-----------------+
+; Data Port     ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++---------------+------------+--------+--------+------------+-----------------+
+; SegmentsA[*]  ; clk        ; 9.012  ; 9.012  ; Rise       ; clk             ;
+;  SegmentsA[0] ; clk        ; 8.862  ; 8.862  ; Rise       ; clk             ;
+;  SegmentsA[1] ; clk        ; 8.883  ; 8.883  ; Rise       ; clk             ;
+;  SegmentsA[2] ; clk        ; 9.012  ; 9.012  ; Rise       ; clk             ;
+;  SegmentsA[3] ; clk        ; 8.865  ; 8.865  ; Rise       ; clk             ;
+;  SegmentsA[4] ; clk        ; 8.817  ; 8.817  ; Rise       ; clk             ;
+;  SegmentsA[5] ; clk        ; 8.927  ; 8.927  ; Rise       ; clk             ;
+;  SegmentsA[6] ; clk        ; 8.463  ; 8.463  ; Rise       ; clk             ;
+; SegmentsB[*]  ; clk        ; 9.218  ; 9.218  ; Rise       ; clk             ;
+;  SegmentsB[0] ; clk        ; 9.090  ; 9.090  ; Rise       ; clk             ;
+;  SegmentsB[1] ; clk        ; 9.218  ; 9.218  ; Rise       ; clk             ;
+;  SegmentsB[2] ; clk        ; 8.857  ; 8.857  ; Rise       ; clk             ;
+;  SegmentsB[3] ; clk        ; 8.843  ; 8.843  ; Rise       ; clk             ;
+;  SegmentsB[4] ; clk        ; 8.799  ; 8.799  ; Rise       ; clk             ;
+;  SegmentsB[5] ; clk        ; 8.832  ; 8.832  ; Rise       ; clk             ;
+;  SegmentsB[6] ; clk        ; 9.204  ; 9.204  ; Rise       ; clk             ;
+; libre         ; clk        ; 10.732 ; 10.732 ; Rise       ; clk             ;
+; ocupado       ; clk        ; 11.292 ; 11.292 ; Rise       ; clk             ;
++---------------+------------+--------+--------+------------+-----------------+
+
+
++-----------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                               ;
++---------------+------------+--------+--------+------------+-----------------+
+; Data Port     ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++---------------+------------+--------+--------+------------+-----------------+
+; SegmentsA[*]  ; clk        ; 8.076  ; 8.076  ; Rise       ; clk             ;
+;  SegmentsA[0] ; clk        ; 8.469  ; 8.469  ; Rise       ; clk             ;
+;  SegmentsA[1] ; clk        ; 8.491  ; 8.491  ; Rise       ; clk             ;
+;  SegmentsA[2] ; clk        ; 8.618  ; 8.618  ; Rise       ; clk             ;
+;  SegmentsA[3] ; clk        ; 8.472  ; 8.472  ; Rise       ; clk             ;
+;  SegmentsA[4] ; clk        ; 8.453  ; 8.453  ; Rise       ; clk             ;
+;  SegmentsA[5] ; clk        ; 8.534  ; 8.534  ; Rise       ; clk             ;
+;  SegmentsA[6] ; clk        ; 8.076  ; 8.076  ; Rise       ; clk             ;
+; SegmentsB[*]  ; clk        ; 8.186  ; 8.186  ; Rise       ; clk             ;
+;  SegmentsB[0] ; clk        ; 8.449  ; 8.449  ; Rise       ; clk             ;
+;  SegmentsB[1] ; clk        ; 8.571  ; 8.571  ; Rise       ; clk             ;
+;  SegmentsB[2] ; clk        ; 8.209  ; 8.209  ; Rise       ; clk             ;
+;  SegmentsB[3] ; clk        ; 8.198  ; 8.198  ; Rise       ; clk             ;
+;  SegmentsB[4] ; clk        ; 8.186  ; 8.186  ; Rise       ; clk             ;
+;  SegmentsB[5] ; clk        ; 8.187  ; 8.187  ; Rise       ; clk             ;
+;  SegmentsB[6] ; clk        ; 8.563  ; 8.563  ; Rise       ; clk             ;
+; libre         ; clk        ; 9.666  ; 9.666  ; Rise       ; clk             ;
+; ocupado       ; clk        ; 10.226 ; 10.226 ; Rise       ; clk             ;
++---------------+------------+--------+--------+------------+-----------------+
+
+
++--------------------------------------------------------------+
+; Propagation Delay                                            ;
++------------+-------------+--------+--------+--------+--------+
+; Input Port ; Output Port ; RR     ; RF     ; FR     ; FF     ;
++------------+-------------+--------+--------+--------+--------+
+; maxP[0]    ; libre       ; 10.377 ;        ;        ; 10.377 ;
+; maxP[0]    ; ocupado     ;        ; 10.937 ; 10.937 ;        ;
+; maxP[1]    ; libre       ; 10.041 ;        ;        ; 10.041 ;
+; maxP[1]    ; ocupado     ;        ; 10.601 ; 10.601 ;        ;
+; maxP[2]    ; libre       ; 9.956  ;        ;        ; 9.956  ;
+; maxP[2]    ; ocupado     ;        ; 10.516 ; 10.516 ;        ;
+; maxP[3]    ; libre       ; 10.101 ;        ;        ; 10.101 ;
+; maxP[3]    ; ocupado     ;        ; 10.661 ; 10.661 ;        ;
+; maxP[4]    ; libre       ; 10.193 ;        ;        ; 10.193 ;
+; maxP[4]    ; ocupado     ;        ; 10.753 ; 10.753 ;        ;
+; maxP[5]    ; libre       ; 10.124 ;        ;        ; 10.124 ;
+; maxP[5]    ; ocupado     ;        ; 10.684 ; 10.684 ;        ;
+; maxP[6]    ; libre       ; 9.918  ;        ;        ; 9.918  ;
+; maxP[6]    ; ocupado     ;        ; 10.478 ; 10.478 ;        ;
+; maxP[7]    ; libre       ; 8.620  ;        ;        ; 8.620  ;
+; maxP[7]    ; ocupado     ;        ; 9.180  ; 9.180  ;        ;
++------------+-------------+--------+--------+--------+--------+
+
+
++--------------------------------------------------------------+
+; Minimum Propagation Delay                                    ;
++------------+-------------+--------+--------+--------+--------+
+; Input Port ; Output Port ; RR     ; RF     ; FR     ; FF     ;
++------------+-------------+--------+--------+--------+--------+
+; maxP[0]    ; libre       ; 10.377 ;        ;        ; 10.377 ;
+; maxP[0]    ; ocupado     ;        ; 10.937 ; 10.937 ;        ;
+; maxP[1]    ; libre       ; 10.041 ;        ;        ; 10.041 ;
+; maxP[1]    ; ocupado     ;        ; 10.601 ; 10.601 ;        ;
+; maxP[2]    ; libre       ; 9.956  ;        ;        ; 9.956  ;
+; maxP[2]    ; ocupado     ;        ; 10.516 ; 10.516 ;        ;
+; maxP[3]    ; libre       ; 10.101 ;        ;        ; 10.101 ;
+; maxP[3]    ; ocupado     ;        ; 10.661 ; 10.661 ;        ;
+; maxP[4]    ; libre       ; 10.193 ;        ;        ; 10.193 ;
+; maxP[4]    ; ocupado     ;        ; 10.753 ; 10.753 ;        ;
+; maxP[5]    ; libre       ; 10.124 ;        ;        ; 10.124 ;
+; maxP[5]    ; ocupado     ;        ; 10.684 ; 10.684 ;        ;
+; maxP[6]    ; libre       ; 9.918  ;        ;        ; 9.918  ;
+; maxP[6]    ; ocupado     ;        ; 10.478 ; 10.478 ;        ;
+; maxP[7]    ; libre       ; 8.620  ;        ;        ; 8.620  ;
+; maxP[7]    ; ocupado     ;        ; 9.180  ; 9.180  ;        ;
++------------+-------------+--------+--------+--------+--------+
+
+
++--------------------------------+
+; Fast Model Setup Summary       ;
++-------+--------+---------------+
+; Clock ; Slack  ; End Point TNS ;
++-------+--------+---------------+
+; clk   ; -0.787 ; -6.086        ;
++-------+--------+---------------+
+
+
++-------------------------------+
+; Fast Model Hold Summary       ;
++-------+-------+---------------+
+; Clock ; Slack ; End Point TNS ;
++-------+-------+---------------+
+; clk   ; 0.290 ; 0.000         ;
++-------+-------+---------------+
+
+
+-------------------------------
+; Fast Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Fast Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
++----------------------------------------+
+; Fast Model Minimum Pulse Width Summary ;
++-------+--------+-----------------------+
+; Clock ; Slack  ; End Point TNS         ;
++-------+--------+-----------------------+
+; clk   ; -1.380 ; -13.380               ;
++-------+--------+-----------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Setup: 'clk'                                                                                                                                ;
++--------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                          ; To Node                            ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; -0.787 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.819      ;
+; -0.757 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.789      ;
+; -0.757 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.789      ;
+; -0.757 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.789      ;
+; -0.757 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.789      ;
+; -0.757 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.789      ;
+; -0.757 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.789      ;
+; -0.757 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.789      ;
+; -0.746 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.778      ;
+; -0.716 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.748      ;
+; -0.716 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.748      ;
+; -0.716 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.748      ;
+; -0.716 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.748      ;
+; -0.716 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.748      ;
+; -0.716 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.748      ;
+; -0.716 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.748      ;
+; -0.716 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.748      ;
+; -0.704 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.736      ;
+; -0.686 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.718      ;
+; -0.686 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.718      ;
+; -0.686 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.718      ;
+; -0.686 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.718      ;
+; -0.686 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.718      ;
+; -0.686 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.718      ;
+; -0.686 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.718      ;
+; -0.674 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.706      ;
+; -0.674 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.706      ;
+; -0.674 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.706      ;
+; -0.674 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.706      ;
+; -0.674 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.706      ;
+; -0.674 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.706      ;
+; -0.674 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.706      ;
+; -0.642 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.674      ;
+; -0.632 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.664      ;
+; -0.612 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.644      ;
+; -0.612 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.644      ;
+; -0.612 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.644      ;
+; -0.612 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.644      ;
+; -0.612 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.644      ;
+; -0.612 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.644      ;
+; -0.612 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.644      ;
+; -0.602 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.634      ;
+; -0.602 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.634      ;
+; -0.602 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.634      ;
+; -0.602 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.634      ;
+; -0.602 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.634      ;
+; -0.602 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.634      ;
+; -0.602 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.634      ;
+; -0.597 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.629      ;
+; -0.567 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.599      ;
+; -0.567 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.599      ;
+; -0.567 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.599      ;
+; -0.567 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.599      ;
+; -0.567 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.599      ;
+; -0.567 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.599      ;
+; -0.567 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.599      ;
+; -0.452 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.484      ;
+; -0.452 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.484      ;
+; -0.452 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.484      ;
+; -0.452 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.484      ;
+; -0.452 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.484      ;
+; -0.452 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.484      ;
+; -0.452 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.484      ;
+; -0.452 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.484      ;
+; -0.203 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.235      ;
+; -0.180 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.212      ;
+; -0.180 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.212      ;
+; -0.180 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.212      ;
+; -0.180 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.212      ;
+; -0.180 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.212      ;
+; -0.180 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.212      ;
+; -0.180 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.212      ;
+; -0.180 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.212      ;
+; -0.170 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.202      ;
+; -0.170 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.202      ;
+; -0.170 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.202      ;
+; -0.170 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.202      ;
+; -0.170 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.202      ;
+; -0.170 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.202      ;
+; -0.170 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 1.000        ; 0.000      ; 1.202      ;
+; 0.586  ; DetectorFlanco:i2|estado_act.Esp1  ; DetectorFlanco:i2|estado_act.Pulso ; clk          ; clk         ; 1.000        ; 0.000      ; 0.446      ;
+; 0.590  ; DetectorFlanco:i1|estado_act.Esp1  ; DetectorFlanco:i1|estado_act.Pulso ; clk          ; clk         ; 1.000        ; 0.000      ; 0.442      ;
++--------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++-------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Hold: 'clk'                                                                                                                                ;
++-------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                          ; To Node                            ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.290 ; DetectorFlanco:i1|estado_act.Esp1  ; DetectorFlanco:i1|estado_act.Pulso ; clk          ; clk         ; 0.000        ; 0.000      ; 0.442      ;
+; 0.294 ; DetectorFlanco:i2|estado_act.Esp1  ; DetectorFlanco:i2|estado_act.Pulso ; clk          ; clk         ; 0.000        ; 0.000      ; 0.446      ;
+; 0.358 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.510      ;
+; 0.379 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.531      ;
+; 0.380 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.532      ;
+; 0.380 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.532      ;
+; 0.454 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.606      ;
+; 0.454 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.606      ;
+; 0.457 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.609      ;
+; 0.458 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.610      ;
+; 0.496 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.648      ;
+; 0.519 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.671      ;
+; 0.520 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.672      ;
+; 0.520 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.672      ;
+; 0.531 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.683      ;
+; 0.554 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.706      ;
+; 0.555 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.707      ;
+; 0.566 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.718      ;
+; 0.589 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.741      ;
+; 0.594 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.746      ;
+; 0.594 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.746      ;
+; 0.598 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.750      ;
+; 0.601 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.753      ;
+; 0.605 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.757      ;
+; 0.624 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.776      ;
+; 0.629 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.781      ;
+; 0.629 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.781      ;
+; 0.633 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.785      ;
+; 0.636 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.788      ;
+; 0.650 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.802      ;
+; 0.664 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.816      ;
+; 0.664 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.816      ;
+; 0.668 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.820      ;
+; 0.671 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.823      ;
+; 0.699 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.851      ;
+; 0.699 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.851      ;
+; 0.706 ; controlaparcamiento:l1|contador[0] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.858      ;
+; 0.722 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.874      ;
+; 0.724 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.876      ;
+; 0.724 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.876      ;
+; 0.725 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.877      ;
+; 0.725 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.877      ;
+; 0.725 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.877      ;
+; 0.734 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.886      ;
+; 0.734 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.886      ;
+; 0.767 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.919      ;
+; 0.769 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[7] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.921      ;
+; 0.769 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.921      ;
+; 0.769 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.921      ;
+; 0.770 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.922      ;
+; 0.770 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.922      ;
+; 0.770 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.000      ; 0.922      ;
+; 0.883 ; DetectorFlanco:i2|estado_act.Pulso ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.035      ;
+; 0.898 ; DetectorFlanco:i1|estado_act.Pulso ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.050      ;
+; 0.967 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[6] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.119      ;
+; 0.969 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.121      ;
+; 0.969 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.121      ;
+; 0.970 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.122      ;
+; 0.970 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.122      ;
+; 0.970 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.122      ;
+; 1.163 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[5] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.315      ;
+; 1.163 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.315      ;
+; 1.164 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.316      ;
+; 1.164 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.316      ;
+; 1.164 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.316      ;
+; 1.181 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.333      ;
+; 1.181 ; controlaparcamiento:l1|contador[2] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.333      ;
+; 1.198 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[4] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.350      ;
+; 1.199 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.351      ;
+; 1.199 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.351      ;
+; 1.199 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.351      ;
+; 1.209 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[3] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.361      ;
+; 1.209 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.361      ;
+; 1.209 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.361      ;
+; 1.253 ; controlaparcamiento:l1|contador[7] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.405      ;
+; 1.271 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[1] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.423      ;
+; 1.271 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[2] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.423      ;
+; 1.274 ; controlaparcamiento:l1|contador[4] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.426      ;
+; 1.308 ; controlaparcamiento:l1|contador[3] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.460      ;
+; 1.316 ; controlaparcamiento:l1|contador[1] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.468      ;
+; 1.340 ; controlaparcamiento:l1|contador[5] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.492      ;
+; 1.442 ; controlaparcamiento:l1|contador[6] ; controlaparcamiento:l1|contador[0] ; clk          ; clk         ; 0.000        ; 0.000      ; 1.594      ;
++-------+------------------------------------+------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++---------------------------------------------------------------------------------------------------------------------+
+; Fast Model Minimum Pulse Width: 'clk'                                                                               ;
++--------+--------------+----------------+------------------+-------+------------+------------------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock ; Clock Edge ; Target                             ;
++--------+--------------+----------------+------------------+-------+------------+------------------------------------+
+; -1.380 ; 1.000        ; 2.380          ; Port Rate        ; clk   ; Rise       ; clk                                ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; clk   ; Rise       ; DetectorFlanco:i1|estado_act.Esp1  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; DetectorFlanco:i1|estado_act.Esp1  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; clk   ; Rise       ; DetectorFlanco:i1|estado_act.Pulso ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; DetectorFlanco:i1|estado_act.Pulso ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; clk   ; Rise       ; DetectorFlanco:i2|estado_act.Esp1  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; DetectorFlanco:i2|estado_act.Esp1  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; clk   ; Rise       ; DetectorFlanco:i2|estado_act.Pulso ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; DetectorFlanco:i2|estado_act.Pulso ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; clk   ; Rise       ; controlaparcamiento:l1|contador[0] ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; controlaparcamiento:l1|contador[0] ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; clk   ; Rise       ; controlaparcamiento:l1|contador[1] ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; controlaparcamiento:l1|contador[1] ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; clk   ; Rise       ; controlaparcamiento:l1|contador[2] ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; controlaparcamiento:l1|contador[2] ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; clk   ; Rise       ; controlaparcamiento:l1|contador[3] ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; controlaparcamiento:l1|contador[3] ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; clk   ; Rise       ; controlaparcamiento:l1|contador[4] ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; controlaparcamiento:l1|contador[4] ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; clk   ; Rise       ; controlaparcamiento:l1|contador[5] ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; controlaparcamiento:l1|contador[5] ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; clk   ; Rise       ; controlaparcamiento:l1|contador[6] ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; controlaparcamiento:l1|contador[6] ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; clk   ; Rise       ; controlaparcamiento:l1|contador[7] ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; clk   ; Rise       ; controlaparcamiento:l1|contador[7] ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; clk|combout                        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; clk|combout                        ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; clk~clkctrl|inclk[0]               ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; clk~clkctrl|inclk[0]               ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; clk~clkctrl|outclk                 ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; clk~clkctrl|outclk                 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; i1|estado_act.Esp1|clk             ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; i1|estado_act.Esp1|clk             ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; i1|estado_act.Pulso|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; i1|estado_act.Pulso|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; i2|estado_act.Esp1|clk             ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; i2|estado_act.Esp1|clk             ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; i2|estado_act.Pulso|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; i2|estado_act.Pulso|clk            ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; l1|contador[0]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; l1|contador[0]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; l1|contador[1]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; l1|contador[1]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; l1|contador[2]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; l1|contador[2]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; l1|contador[3]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; l1|contador[3]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; l1|contador[4]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; l1|contador[4]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; l1|contador[5]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; l1|contador[5]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; l1|contador[6]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; l1|contador[6]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; clk   ; Rise       ; l1|contador[7]|clk                 ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; clk   ; Rise       ; l1|contador[7]|clk                 ;
++--------+--------------+----------------+------------------+-------+------------+------------------------------------+
+
+
++-------------------------------------------------------------------------+
+; Setup Times                                                             ;
++-------------+------------+-------+-------+------------+-----------------+
+; Data Port   ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-------------+------------+-------+-------+------------+-----------------+
+; entra_coche ; clk        ; 2.251 ; 2.251 ; Rise       ; clk             ;
+; maxP[*]     ; clk        ; 1.148 ; 1.148 ; Rise       ; clk             ;
+;  maxP[0]    ; clk        ; 1.148 ; 1.148 ; Rise       ; clk             ;
+;  maxP[1]    ; clk        ; 1.023 ; 1.023 ; Rise       ; clk             ;
+;  maxP[2]    ; clk        ; 0.988 ; 0.988 ; Rise       ; clk             ;
+;  maxP[3]    ; clk        ; 1.028 ; 1.028 ; Rise       ; clk             ;
+;  maxP[4]    ; clk        ; 1.105 ; 1.105 ; Rise       ; clk             ;
+;  maxP[5]    ; clk        ; 1.079 ; 1.079 ; Rise       ; clk             ;
+;  maxP[6]    ; clk        ; 0.967 ; 0.967 ; Rise       ; clk             ;
+;  maxP[7]    ; clk        ; 0.464 ; 0.464 ; Rise       ; clk             ;
+; sale_coche  ; clk        ; 2.269 ; 2.269 ; Rise       ; clk             ;
++-------------+------------+-------+-------+------------+-----------------+
+
+
++---------------------------------------------------------------------------+
+; Hold Times                                                                ;
++-------------+------------+--------+--------+------------+-----------------+
+; Data Port   ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-------------+------------+--------+--------+------------+-----------------+
+; entra_coche ; clk        ; -2.129 ; -2.129 ; Rise       ; clk             ;
+; maxP[*]     ; clk        ; 0.089  ; 0.089  ; Rise       ; clk             ;
+;  maxP[0]    ; clk        ; -0.595 ; -0.595 ; Rise       ; clk             ;
+;  maxP[1]    ; clk        ; -0.470 ; -0.470 ; Rise       ; clk             ;
+;  maxP[2]    ; clk        ; -0.435 ; -0.435 ; Rise       ; clk             ;
+;  maxP[3]    ; clk        ; -0.475 ; -0.475 ; Rise       ; clk             ;
+;  maxP[4]    ; clk        ; -0.552 ; -0.552 ; Rise       ; clk             ;
+;  maxP[5]    ; clk        ; -0.526 ; -0.526 ; Rise       ; clk             ;
+;  maxP[6]    ; clk        ; -0.414 ; -0.414 ; Rise       ; clk             ;
+;  maxP[7]    ; clk        ; 0.089  ; 0.089  ; Rise       ; clk             ;
+; sale_coche  ; clk        ; -2.148 ; -2.148 ; Rise       ; clk             ;
++-------------+------------+--------+--------+------------+-----------------+
+
+
++---------------------------------------------------------------------------+
+; Clock to Output Times                                                     ;
++---------------+------------+-------+-------+------------+-----------------+
+; Data Port     ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++---------------+------------+-------+-------+------------+-----------------+
+; SegmentsA[*]  ; clk        ; 4.534 ; 4.534 ; Rise       ; clk             ;
+;  SegmentsA[0] ; clk        ; 4.448 ; 4.448 ; Rise       ; clk             ;
+;  SegmentsA[1] ; clk        ; 4.462 ; 4.462 ; Rise       ; clk             ;
+;  SegmentsA[2] ; clk        ; 4.534 ; 4.534 ; Rise       ; clk             ;
+;  SegmentsA[3] ; clk        ; 4.450 ; 4.450 ; Rise       ; clk             ;
+;  SegmentsA[4] ; clk        ; 4.438 ; 4.438 ; Rise       ; clk             ;
+;  SegmentsA[5] ; clk        ; 4.476 ; 4.476 ; Rise       ; clk             ;
+;  SegmentsA[6] ; clk        ; 4.269 ; 4.269 ; Rise       ; clk             ;
+; SegmentsB[*]  ; clk        ; 4.597 ; 4.597 ; Rise       ; clk             ;
+;  SegmentsB[0] ; clk        ; 4.529 ; 4.529 ; Rise       ; clk             ;
+;  SegmentsB[1] ; clk        ; 4.597 ; 4.597 ; Rise       ; clk             ;
+;  SegmentsB[2] ; clk        ; 4.442 ; 4.442 ; Rise       ; clk             ;
+;  SegmentsB[3] ; clk        ; 4.431 ; 4.431 ; Rise       ; clk             ;
+;  SegmentsB[4] ; clk        ; 4.425 ; 4.425 ; Rise       ; clk             ;
+;  SegmentsB[5] ; clk        ; 4.418 ; 4.418 ; Rise       ; clk             ;
+;  SegmentsB[6] ; clk        ; 4.581 ; 4.581 ; Rise       ; clk             ;
+; libre         ; clk        ; 5.287 ; 5.287 ; Rise       ; clk             ;
+; ocupado       ; clk        ; 5.490 ; 5.490 ; Rise       ; clk             ;
++---------------+------------+-------+-------+------------+-----------------+
+
+
++---------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                             ;
++---------------+------------+-------+-------+------------+-----------------+
+; Data Port     ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++---------------+------------+-------+-------+------------+-----------------+
+; SegmentsA[*]  ; clk        ; 4.131 ; 4.131 ; Rise       ; clk             ;
+;  SegmentsA[0] ; clk        ; 4.313 ; 4.313 ; Rise       ; clk             ;
+;  SegmentsA[1] ; clk        ; 4.325 ; 4.325 ; Rise       ; clk             ;
+;  SegmentsA[2] ; clk        ; 4.399 ; 4.399 ; Rise       ; clk             ;
+;  SegmentsA[3] ; clk        ; 4.310 ; 4.310 ; Rise       ; clk             ;
+;  SegmentsA[4] ; clk        ; 4.299 ; 4.299 ; Rise       ; clk             ;
+;  SegmentsA[5] ; clk        ; 4.339 ; 4.339 ; Rise       ; clk             ;
+;  SegmentsA[6] ; clk        ; 4.131 ; 4.131 ; Rise       ; clk             ;
+; SegmentsB[*]  ; clk        ; 4.221 ; 4.221 ; Rise       ; clk             ;
+;  SegmentsB[0] ; clk        ; 4.337 ; 4.337 ; Rise       ; clk             ;
+;  SegmentsB[1] ; clk        ; 4.393 ; 4.393 ; Rise       ; clk             ;
+;  SegmentsB[2] ; clk        ; 4.245 ; 4.245 ; Rise       ; clk             ;
+;  SegmentsB[3] ; clk        ; 4.233 ; 4.233 ; Rise       ; clk             ;
+;  SegmentsB[4] ; clk        ; 4.221 ; 4.221 ; Rise       ; clk             ;
+;  SegmentsB[5] ; clk        ; 4.222 ; 4.222 ; Rise       ; clk             ;
+;  SegmentsB[6] ; clk        ; 4.386 ; 4.386 ; Rise       ; clk             ;
+; libre         ; clk        ; 4.903 ; 4.903 ; Rise       ; clk             ;
+; ocupado       ; clk        ; 5.106 ; 5.106 ; Rise       ; clk             ;
++---------------+------------+-------+-------+------------+-----------------+
+
+
++----------------------------------------------------------+
+; Propagation Delay                                        ;
++------------+-------------+-------+-------+-------+-------+
+; Input Port ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++------------+-------------+-------+-------+-------+-------+
+; maxP[0]    ; libre       ; 4.648 ;       ;       ; 4.648 ;
+; maxP[0]    ; ocupado     ;       ; 4.851 ; 4.851 ;       ;
+; maxP[1]    ; libre       ; 4.523 ;       ;       ; 4.523 ;
+; maxP[1]    ; ocupado     ;       ; 4.726 ; 4.726 ;       ;
+; maxP[2]    ; libre       ; 4.488 ;       ;       ; 4.488 ;
+; maxP[2]    ; ocupado     ;       ; 4.691 ; 4.691 ;       ;
+; maxP[3]    ; libre       ; 4.528 ;       ;       ; 4.528 ;
+; maxP[3]    ; ocupado     ;       ; 4.731 ; 4.731 ;       ;
+; maxP[4]    ; libre       ; 4.605 ;       ;       ; 4.605 ;
+; maxP[4]    ; ocupado     ;       ; 4.808 ; 4.808 ;       ;
+; maxP[5]    ; libre       ; 4.579 ;       ;       ; 4.579 ;
+; maxP[5]    ; ocupado     ;       ; 4.782 ; 4.782 ;       ;
+; maxP[6]    ; libre       ; 4.467 ;       ;       ; 4.467 ;
+; maxP[6]    ; ocupado     ;       ; 4.670 ; 4.670 ;       ;
+; maxP[7]    ; libre       ; 3.964 ;       ;       ; 3.964 ;
+; maxP[7]    ; ocupado     ;       ; 4.167 ; 4.167 ;       ;
++------------+-------------+-------+-------+-------+-------+
+
+
++----------------------------------------------------------+
+; Minimum Propagation Delay                                ;
++------------+-------------+-------+-------+-------+-------+
+; Input Port ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++------------+-------------+-------+-------+-------+-------+
+; maxP[0]    ; libre       ; 4.648 ;       ;       ; 4.648 ;
+; maxP[0]    ; ocupado     ;       ; 4.851 ; 4.851 ;       ;
+; maxP[1]    ; libre       ; 4.523 ;       ;       ; 4.523 ;
+; maxP[1]    ; ocupado     ;       ; 4.726 ; 4.726 ;       ;
+; maxP[2]    ; libre       ; 4.488 ;       ;       ; 4.488 ;
+; maxP[2]    ; ocupado     ;       ; 4.691 ; 4.691 ;       ;
+; maxP[3]    ; libre       ; 4.528 ;       ;       ; 4.528 ;
+; maxP[3]    ; ocupado     ;       ; 4.731 ; 4.731 ;       ;
+; maxP[4]    ; libre       ; 4.605 ;       ;       ; 4.605 ;
+; maxP[4]    ; ocupado     ;       ; 4.808 ; 4.808 ;       ;
+; maxP[5]    ; libre       ; 4.579 ;       ;       ; 4.579 ;
+; maxP[5]    ; ocupado     ;       ; 4.782 ; 4.782 ;       ;
+; maxP[6]    ; libre       ; 4.467 ;       ;       ; 4.467 ;
+; maxP[6]    ; ocupado     ;       ; 4.670 ; 4.670 ;       ;
+; maxP[7]    ; libre       ; 3.964 ;       ;       ; 3.964 ;
+; maxP[7]    ; ocupado     ;       ; 4.167 ; 4.167 ;       ;
++------------+-------------+-------+-------+-------+-------+
+
+
++-------------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                           ;
++------------------+---------+-------+----------+---------+---------------------+
+; Clock            ; Setup   ; Hold  ; Recovery ; Removal ; Minimum Pulse Width ;
++------------------+---------+-------+----------+---------+---------------------+
+; Worst-case Slack ; -3.738  ; 0.290 ; N/A      ; N/A     ; -1.631              ;
+;  clk             ; -3.738  ; 0.290 ; N/A      ; N/A     ; -1.631              ;
+; Design-wide TNS  ; -28.185 ; 0.0   ; 0.0      ; 0.0     ; -16.295             ;
+;  clk             ; -28.185 ; 0.000 ; N/A      ; N/A     ; -16.295             ;
++------------------+---------+-------+----------+---------+---------------------+
+
+
++-------------------------------------------------------------------------+
+; Setup Times                                                             ;
++-------------+------------+-------+-------+------------+-----------------+
+; Data Port   ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-------------+------------+-------+-------+------------+-----------------+
+; entra_coche ; clk        ; 4.877 ; 4.877 ; Rise       ; clk             ;
+; maxP[*]     ; clk        ; 4.383 ; 4.383 ; Rise       ; clk             ;
+;  maxP[0]    ; clk        ; 4.383 ; 4.383 ; Rise       ; clk             ;
+;  maxP[1]    ; clk        ; 4.047 ; 4.047 ; Rise       ; clk             ;
+;  maxP[2]    ; clk        ; 3.962 ; 3.962 ; Rise       ; clk             ;
+;  maxP[3]    ; clk        ; 4.107 ; 4.107 ; Rise       ; clk             ;
+;  maxP[4]    ; clk        ; 4.199 ; 4.199 ; Rise       ; clk             ;
+;  maxP[5]    ; clk        ; 4.130 ; 4.130 ; Rise       ; clk             ;
+;  maxP[6]    ; clk        ; 3.924 ; 3.924 ; Rise       ; clk             ;
+;  maxP[7]    ; clk        ; 2.626 ; 2.626 ; Rise       ; clk             ;
+; sale_coche  ; clk        ; 4.896 ; 4.896 ; Rise       ; clk             ;
++-------------+------------+-------+-------+------------+-----------------+
+
+
++---------------------------------------------------------------------------+
+; Hold Times                                                                ;
++-------------+------------+--------+--------+------------+-----------------+
+; Data Port   ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-------------+------------+--------+--------+------------+-----------------+
+; entra_coche ; clk        ; -2.129 ; -2.129 ; Rise       ; clk             ;
+; maxP[*]     ; clk        ; 0.089  ; 0.089  ; Rise       ; clk             ;
+;  maxP[0]    ; clk        ; -0.595 ; -0.595 ; Rise       ; clk             ;
+;  maxP[1]    ; clk        ; -0.470 ; -0.470 ; Rise       ; clk             ;
+;  maxP[2]    ; clk        ; -0.435 ; -0.435 ; Rise       ; clk             ;
+;  maxP[3]    ; clk        ; -0.475 ; -0.475 ; Rise       ; clk             ;
+;  maxP[4]    ; clk        ; -0.552 ; -0.552 ; Rise       ; clk             ;
+;  maxP[5]    ; clk        ; -0.526 ; -0.526 ; Rise       ; clk             ;
+;  maxP[6]    ; clk        ; -0.414 ; -0.414 ; Rise       ; clk             ;
+;  maxP[7]    ; clk        ; 0.089  ; 0.089  ; Rise       ; clk             ;
+; sale_coche  ; clk        ; -2.148 ; -2.148 ; Rise       ; clk             ;
++-------------+------------+--------+--------+------------+-----------------+
+
+
++-----------------------------------------------------------------------------+
+; Clock to Output Times                                                       ;
++---------------+------------+--------+--------+------------+-----------------+
+; Data Port     ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++---------------+------------+--------+--------+------------+-----------------+
+; SegmentsA[*]  ; clk        ; 9.012  ; 9.012  ; Rise       ; clk             ;
+;  SegmentsA[0] ; clk        ; 8.862  ; 8.862  ; Rise       ; clk             ;
+;  SegmentsA[1] ; clk        ; 8.883  ; 8.883  ; Rise       ; clk             ;
+;  SegmentsA[2] ; clk        ; 9.012  ; 9.012  ; Rise       ; clk             ;
+;  SegmentsA[3] ; clk        ; 8.865  ; 8.865  ; Rise       ; clk             ;
+;  SegmentsA[4] ; clk        ; 8.817  ; 8.817  ; Rise       ; clk             ;
+;  SegmentsA[5] ; clk        ; 8.927  ; 8.927  ; Rise       ; clk             ;
+;  SegmentsA[6] ; clk        ; 8.463  ; 8.463  ; Rise       ; clk             ;
+; SegmentsB[*]  ; clk        ; 9.218  ; 9.218  ; Rise       ; clk             ;
+;  SegmentsB[0] ; clk        ; 9.090  ; 9.090  ; Rise       ; clk             ;
+;  SegmentsB[1] ; clk        ; 9.218  ; 9.218  ; Rise       ; clk             ;
+;  SegmentsB[2] ; clk        ; 8.857  ; 8.857  ; Rise       ; clk             ;
+;  SegmentsB[3] ; clk        ; 8.843  ; 8.843  ; Rise       ; clk             ;
+;  SegmentsB[4] ; clk        ; 8.799  ; 8.799  ; Rise       ; clk             ;
+;  SegmentsB[5] ; clk        ; 8.832  ; 8.832  ; Rise       ; clk             ;
+;  SegmentsB[6] ; clk        ; 9.204  ; 9.204  ; Rise       ; clk             ;
+; libre         ; clk        ; 10.732 ; 10.732 ; Rise       ; clk             ;
+; ocupado       ; clk        ; 11.292 ; 11.292 ; Rise       ; clk             ;
++---------------+------------+--------+--------+------------+-----------------+
+
+
++---------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                             ;
++---------------+------------+-------+-------+------------+-----------------+
+; Data Port     ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++---------------+------------+-------+-------+------------+-----------------+
+; SegmentsA[*]  ; clk        ; 4.131 ; 4.131 ; Rise       ; clk             ;
+;  SegmentsA[0] ; clk        ; 4.313 ; 4.313 ; Rise       ; clk             ;
+;  SegmentsA[1] ; clk        ; 4.325 ; 4.325 ; Rise       ; clk             ;
+;  SegmentsA[2] ; clk        ; 4.399 ; 4.399 ; Rise       ; clk             ;
+;  SegmentsA[3] ; clk        ; 4.310 ; 4.310 ; Rise       ; clk             ;
+;  SegmentsA[4] ; clk        ; 4.299 ; 4.299 ; Rise       ; clk             ;
+;  SegmentsA[5] ; clk        ; 4.339 ; 4.339 ; Rise       ; clk             ;
+;  SegmentsA[6] ; clk        ; 4.131 ; 4.131 ; Rise       ; clk             ;
+; SegmentsB[*]  ; clk        ; 4.221 ; 4.221 ; Rise       ; clk             ;
+;  SegmentsB[0] ; clk        ; 4.337 ; 4.337 ; Rise       ; clk             ;
+;  SegmentsB[1] ; clk        ; 4.393 ; 4.393 ; Rise       ; clk             ;
+;  SegmentsB[2] ; clk        ; 4.245 ; 4.245 ; Rise       ; clk             ;
+;  SegmentsB[3] ; clk        ; 4.233 ; 4.233 ; Rise       ; clk             ;
+;  SegmentsB[4] ; clk        ; 4.221 ; 4.221 ; Rise       ; clk             ;
+;  SegmentsB[5] ; clk        ; 4.222 ; 4.222 ; Rise       ; clk             ;
+;  SegmentsB[6] ; clk        ; 4.386 ; 4.386 ; Rise       ; clk             ;
+; libre         ; clk        ; 4.903 ; 4.903 ; Rise       ; clk             ;
+; ocupado       ; clk        ; 5.106 ; 5.106 ; Rise       ; clk             ;
++---------------+------------+-------+-------+------------+-----------------+
+
+
++--------------------------------------------------------------+
+; Progagation Delay                                            ;
++------------+-------------+--------+--------+--------+--------+
+; Input Port ; Output Port ; RR     ; RF     ; FR     ; FF     ;
++------------+-------------+--------+--------+--------+--------+
+; maxP[0]    ; libre       ; 10.377 ;        ;        ; 10.377 ;
+; maxP[0]    ; ocupado     ;        ; 10.937 ; 10.937 ;        ;
+; maxP[1]    ; libre       ; 10.041 ;        ;        ; 10.041 ;
+; maxP[1]    ; ocupado     ;        ; 10.601 ; 10.601 ;        ;
+; maxP[2]    ; libre       ; 9.956  ;        ;        ; 9.956  ;
+; maxP[2]    ; ocupado     ;        ; 10.516 ; 10.516 ;        ;
+; maxP[3]    ; libre       ; 10.101 ;        ;        ; 10.101 ;
+; maxP[3]    ; ocupado     ;        ; 10.661 ; 10.661 ;        ;
+; maxP[4]    ; libre       ; 10.193 ;        ;        ; 10.193 ;
+; maxP[4]    ; ocupado     ;        ; 10.753 ; 10.753 ;        ;
+; maxP[5]    ; libre       ; 10.124 ;        ;        ; 10.124 ;
+; maxP[5]    ; ocupado     ;        ; 10.684 ; 10.684 ;        ;
+; maxP[6]    ; libre       ; 9.918  ;        ;        ; 9.918  ;
+; maxP[6]    ; ocupado     ;        ; 10.478 ; 10.478 ;        ;
+; maxP[7]    ; libre       ; 8.620  ;        ;        ; 8.620  ;
+; maxP[7]    ; ocupado     ;        ; 9.180  ; 9.180  ;        ;
++------------+-------------+--------+--------+--------+--------+
+
+
++----------------------------------------------------------+
+; Minimum Progagation Delay                                ;
++------------+-------------+-------+-------+-------+-------+
+; Input Port ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++------------+-------------+-------+-------+-------+-------+
+; maxP[0]    ; libre       ; 4.648 ;       ;       ; 4.648 ;
+; maxP[0]    ; ocupado     ;       ; 4.851 ; 4.851 ;       ;
+; maxP[1]    ; libre       ; 4.523 ;       ;       ; 4.523 ;
+; maxP[1]    ; ocupado     ;       ; 4.726 ; 4.726 ;       ;
+; maxP[2]    ; libre       ; 4.488 ;       ;       ; 4.488 ;
+; maxP[2]    ; ocupado     ;       ; 4.691 ; 4.691 ;       ;
+; maxP[3]    ; libre       ; 4.528 ;       ;       ; 4.528 ;
+; maxP[3]    ; ocupado     ;       ; 4.731 ; 4.731 ;       ;
+; maxP[4]    ; libre       ; 4.605 ;       ;       ; 4.605 ;
+; maxP[4]    ; ocupado     ;       ; 4.808 ; 4.808 ;       ;
+; maxP[5]    ; libre       ; 4.579 ;       ;       ; 4.579 ;
+; maxP[5]    ; ocupado     ;       ; 4.782 ; 4.782 ;       ;
+; maxP[6]    ; libre       ; 4.467 ;       ;       ; 4.467 ;
+; maxP[6]    ; ocupado     ;       ; 4.670 ; 4.670 ;       ;
+; maxP[7]    ; libre       ; 3.964 ;       ;       ; 3.964 ;
+; maxP[7]    ; ocupado     ;       ; 4.167 ; 4.167 ;       ;
++------------+-------------+-------+-------+-------+-------+
+
+
++-------------------------------------------------------------------+
+; Setup Transfers                                                   ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; clk        ; clk      ; 478      ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++-------------------------------------------------------------------+
+; Hold Transfers                                                    ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; clk        ; clk      ; 478      ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design
+
+
+---------------
+; Report RSKM ;
+---------------
+No dedicated SERDES Receiver circuitry present in device or used in design
+
+
++------------------------------------------------+
+; Unconstrained Paths                            ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 11    ; 11   ;
+; Unconstrained Input Port Paths  ; 96    ; 96   ;
+; Unconstrained Output Ports      ; 16    ; 16   ;
+; Unconstrained Output Port Paths ; 88    ; 88   ;
++---------------------------------+-------+------+
+
+
++------------------------------------+
+; TimeQuest Timing Analyzer Messages ;
++------------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit TimeQuest Timing Analyzer
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+    Info: Processing started: Thu Nov 30 17:36:47 2023
+Info: Command: quartus_sta pract10 -c pract10
+Info: qsta_default_script.tcl version: #1
+Warning (20028): Parallel compilation is not licensed and has been disabled
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Critical Warning (332012): Synopsys Design Constraints File file not found: 'pract10.sdc'. A Synopsys Design Constraints File is required by the TimeQuest Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332105): Deriving Clocks
+    Info (332105): create_clock -period 1.000 -name clk clk
+Info: Found TIMEQUEST_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow Model
+Critical Warning (332148): Timing requirements not met
+Info (332146): Worst-case setup slack is -3.738
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -3.738       -28.185 clk 
+Info (332146): Worst-case hold slack is 0.770
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     0.770         0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is -1.631
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.631       -16.295 clk 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info: Analyzing Fast Model
+Critical Warning (332148): Timing requirements not met
+Info (332146): Worst-case setup slack is -0.787
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -0.787        -6.086 clk 
+Info (332146): Worst-case hold slack is 0.290
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     0.290         0.000 clk 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is -1.380
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.380       -13.380 clk 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus II 64-Bit TimeQuest Timing Analyzer was successful. 0 errors, 4 warnings
+    Info: Peak virtual memory: 4539 megabytes
+    Info: Processing ended: Thu Nov 30 17:36:48 2023
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+
+

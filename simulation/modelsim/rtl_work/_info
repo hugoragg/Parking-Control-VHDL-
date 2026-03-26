@@ -1,0 +1,187 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\hugor\OneDrive\Escritorio\ICAI 1\ICAI 2\Sistemas Digitales\Laboratorio\Practica 10\pract10\simulation\modelsim
+Ebina7seg
+Z1 w1701069922
+Z2 DPx3 std 6 textio 0 22 5>J:;AW>W0[[dW0I6EN1Q0
+Z3 DPx4 ieee 14 std_logic_1164 0 22 5=aWaoGZSMWIcH0i^f`XF1
+Z4 dC:\Users\hugor\OneDrive\Escritorio\ICAI 1\ICAI 2\Sistemas Digitales\Laboratorio\Practica 10\pract10\simulation\modelsim
+Z5 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/BinA7Seg.vhd
+Z6 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/BinA7Seg.vhd
+l0
+L5
+VG@zhUYll@i9:BoDZFkGIZ3
+Z7 OV;C;10.1d;51
+31
+Z8 !s108 1702817909.175000
+Z9 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/BinA7Seg.vhd|
+Z10 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/BinA7Seg.vhd|
+Z11 o-93 -work work -O0
+Z12 tExplicit 1
+!s100 AUQI0W6WISz9^3SQkTHkX1
+!i10b 1
+Abehavioral
+R2
+R3
+Z13 DEx4 work 8 bina7seg 0 22 G@zhUYll@i9:BoDZFkGIZ3
+l16
+L14
+V5N:lNa@MKReGVm>2iQQ?c2
+R7
+31
+R8
+R9
+R10
+R11
+R12
+!s100 OcVceh4G15a`n3kJo=Bfc2
+!i10b 1
+Econtrolaparcamiento
+Z14 w1701244824
+Z15 DPx4 ieee 11 numeric_std 0 22 O3PF8EB`?j9=z7KT`fn941
+R2
+R3
+R4
+Z16 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/controlaparcamiento.vhd
+Z17 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/controlaparcamiento.vhd
+l0
+L5
+V3lXGc29KGS;J;?YE64kGi3
+R7
+31
+Z18 !s108 1702817909.285000
+Z19 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/controlaparcamiento.vhd|
+Z20 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/controlaparcamiento.vhd|
+R11
+R12
+!s100 4Y7ZoL]do19Z[B]SEkDOz1
+!i10b 1
+Abehavioral
+R15
+R2
+R3
+Z21 DEx4 work 19 controlaparcamiento 0 22 3lXGc29KGS;J;?YE64kGi3
+l18
+L16
+VhBSPBc^HzmlE];K]CVBeS1
+R7
+31
+R18
+R19
+R20
+R11
+R12
+!s100 zLC2Q2lTmgV^zJcmhjO5Y1
+!i10b 1
+Econtrolaparcamiento_vhd_tst
+Z22 w1701243748
+R2
+R3
+R4
+Z23 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/ControlAparcamiento_vhd_tst.vhd
+Z24 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/ControlAparcamiento_vhd_tst.vhd
+l0
+L3
+Vf[;KYJI9_?f8T8Pl`EA?K0
+!s100 UWSA3HS;Mo3ZL2NhfFE>`0
+R7
+31
+!i10b 1
+Z25 !s108 1702817909.505000
+Z26 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/ControlAparcamiento_vhd_tst.vhd|
+Z27 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/ControlAparcamiento_vhd_tst.vhd|
+R11
+R12
+Acontrolaparcamiento_arch
+R2
+R3
+DEx4 work 27 controlaparcamiento_vhd_tst 0 22 f[;KYJI9_?f8T8Pl`EA?K0
+l28
+L6
+VkQOg`maUZNkJ2niRgNNU?3
+!s100 Y5daDMaB1mg>cBbc^i>U31
+R7
+31
+!i10b 1
+R25
+R26
+R27
+R11
+R12
+Edetectorflanco
+Z28 w1701071868
+R2
+R3
+R4
+Z29 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/detectorflanco.vhd
+Z30 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/detectorflanco.vhd
+l0
+L4
+VIbF9k9?0Pce;0lZInZCbZ0
+R7
+31
+Z31 !s108 1702817909.080000
+Z32 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/detectorflanco.vhd|
+Z33 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/detectorflanco.vhd|
+R11
+R12
+!s100 =2>8bgY?X=59AlV>CgT0e1
+!i10b 1
+Abehavioral
+R2
+R3
+Z34 DEx4 work 14 detectorflanco 0 22 IbF9k9?0Pce;0lZInZCbZ0
+l19
+L14
+V22ckbQF>z<`7nF9M]<5=n0
+R7
+31
+R31
+R32
+R33
+R11
+R12
+!s100 Ozb9Q6I<eFZ3DcalaaT]92
+!i10b 1
+Epract10
+Z35 w1701075346
+R15
+R2
+R3
+R4
+Z36 8C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/pract10.vhd
+Z37 FC:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/pract10.vhd
+l0
+L5
+VPdMMVhECzZOT1B6nfUh3m3
+R7
+31
+Z38 !s108 1702817909.380000
+Z39 !s90 -reportprogress|300|-93|-work|work|C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/pract10.vhd|
+Z40 !s107 C:/Users/hugor/OneDrive/Escritorio/ICAI 1/ICAI 2/Sistemas Digitales/Laboratorio/Practica 10/pract10/pract10.vhd|
+R11
+R12
+!s100 =jH2H1JKj2nnEY0Nm^e593
+!i10b 1
+Abehavioral
+R13
+R21
+R34
+R15
+R2
+R3
+DEx4 work 7 pract10 0 22 PdMMVhECzZOT1B6nfUh3m3
+l20
+L16
+V`=nU9GjzSFQf7aL?4d9jm3
+R7
+31
+R38
+R39
+R40
+R11
+R12
+!s100 <GbCnU;6iWdWJo4USHdW11
+!i10b 1

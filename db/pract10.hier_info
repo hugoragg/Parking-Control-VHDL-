@@ -1,0 +1,180 @@
+|pract10
+clk => detectorflanco:i1.clk
+clk => detectorflanco:i2.clk
+clk => controlaparcamiento:l1.clk
+reset_n => detectorflanco:i1.reset_n
+reset_n => detectorflanco:i2.reset_n
+reset_n => controlaparcamiento:l1.reset_n
+entra_coche => detectorflanco:i1.e
+sale_coche => detectorflanco:i2.e
+maxP[0] => controlaparcamiento:l1.maxP[0]
+maxP[1] => controlaparcamiento:l1.maxP[1]
+maxP[2] => controlaparcamiento:l1.maxP[2]
+maxP[3] => controlaparcamiento:l1.maxP[3]
+maxP[4] => controlaparcamiento:l1.maxP[4]
+maxP[5] => controlaparcamiento:l1.maxP[5]
+maxP[6] => controlaparcamiento:l1.maxP[6]
+maxP[7] => controlaparcamiento:l1.maxP[7]
+libre <= controlaparcamiento:l1.libre
+ocupado <= controlaparcamiento:l1.ocupado
+SegmentsA[0] <= bina7seg:salidadisplay2.Salida[0]
+SegmentsA[1] <= bina7seg:salidadisplay2.Salida[1]
+SegmentsA[2] <= bina7seg:salidadisplay2.Salida[2]
+SegmentsA[3] <= bina7seg:salidadisplay2.Salida[3]
+SegmentsA[4] <= bina7seg:salidadisplay2.Salida[4]
+SegmentsA[5] <= bina7seg:salidadisplay2.Salida[5]
+SegmentsA[6] <= bina7seg:salidadisplay2.Salida[6]
+SegmentsB[0] <= bina7seg:salidadisplay1.Salida[0]
+SegmentsB[1] <= bina7seg:salidadisplay1.Salida[1]
+SegmentsB[2] <= bina7seg:salidadisplay1.Salida[2]
+SegmentsB[3] <= bina7seg:salidadisplay1.Salida[3]
+SegmentsB[4] <= bina7seg:salidadisplay1.Salida[4]
+SegmentsB[5] <= bina7seg:salidadisplay1.Salida[5]
+SegmentsB[6] <= bina7seg:salidadisplay1.Salida[6]
+
+
+|pract10|DetectorFlanco:i1
+e => estado_sig.OUTPUTSELECT
+e => estado_sig.OUTPUTSELECT
+e => estado_sig.OUTPUTSELECT
+e => Selector2.IN2
+e => estado_sig.OUTPUTSELECT
+e => estado_sig.OUTPUTSELECT
+e => estado_sig.OUTPUTSELECT
+e => Selector0.IN1
+reset_n => estado_act~3.DATAIN
+clk => estado_act~1.DATAIN
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|pract10|DetectorFlanco:i2
+e => estado_sig.OUTPUTSELECT
+e => estado_sig.OUTPUTSELECT
+e => estado_sig.OUTPUTSELECT
+e => Selector2.IN2
+e => estado_sig.OUTPUTSELECT
+e => estado_sig.OUTPUTSELECT
+e => estado_sig.OUTPUTSELECT
+e => Selector0.IN1
+reset_n => estado_act~3.DATAIN
+clk => estado_act~1.DATAIN
+s <= s.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|pract10|controlaparcamiento:l1
+clk => contador[0].CLK
+clk => contador[1].CLK
+clk => contador[2].CLK
+clk => contador[3].CLK
+clk => contador[4].CLK
+clk => contador[5].CLK
+clk => contador[6].CLK
+clk => contador[7].CLK
+reset_n => contador[0].ACLR
+reset_n => contador[1].ACLR
+reset_n => contador[2].ACLR
+reset_n => contador[3].ACLR
+reset_n => contador[4].ACLR
+reset_n => contador[5].ACLR
+reset_n => contador[6].ACLR
+reset_n => contador[7].ACLR
+entra => process_0.IN0
+entra => process_0.IN0
+sale => process_0.IN1
+sale => process_0.IN1
+maxP[0] => LessThan1.IN8
+maxP[1] => LessThan1.IN7
+maxP[2] => LessThan1.IN6
+maxP[3] => LessThan1.IN5
+maxP[4] => LessThan1.IN4
+maxP[5] => LessThan1.IN3
+maxP[6] => LessThan1.IN2
+maxP[7] => LessThan1.IN1
+libre <= LessThan1.DB_MAX_OUTPUT_PORT_TYPE
+ocupado <= LessThan1.DB_MAX_OUTPUT_PORT_TYPE
+Num_Coches[0] <= contador[0].DB_MAX_OUTPUT_PORT_TYPE
+Num_Coches[1] <= contador[1].DB_MAX_OUTPUT_PORT_TYPE
+Num_Coches[2] <= contador[2].DB_MAX_OUTPUT_PORT_TYPE
+Num_Coches[3] <= contador[3].DB_MAX_OUTPUT_PORT_TYPE
+Num_Coches[4] <= contador[4].DB_MAX_OUTPUT_PORT_TYPE
+Num_Coches[5] <= contador[5].DB_MAX_OUTPUT_PORT_TYPE
+Num_Coches[6] <= contador[6].DB_MAX_OUTPUT_PORT_TYPE
+Num_Coches[7] <= contador[7].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|pract10|BinA7seg:salidadisplay1
+entrada[0] => Mux0.IN19
+entrada[0] => Mux1.IN19
+entrada[0] => Mux2.IN19
+entrada[0] => Mux3.IN19
+entrada[0] => Mux4.IN19
+entrada[0] => Mux5.IN19
+entrada[0] => Mux6.IN19
+entrada[1] => Mux0.IN18
+entrada[1] => Mux1.IN18
+entrada[1] => Mux2.IN18
+entrada[1] => Mux3.IN18
+entrada[1] => Mux4.IN18
+entrada[1] => Mux5.IN18
+entrada[1] => Mux6.IN18
+entrada[2] => Mux0.IN17
+entrada[2] => Mux1.IN17
+entrada[2] => Mux2.IN17
+entrada[2] => Mux3.IN17
+entrada[2] => Mux4.IN17
+entrada[2] => Mux5.IN17
+entrada[2] => Mux6.IN17
+entrada[3] => Mux0.IN16
+entrada[3] => Mux1.IN16
+entrada[3] => Mux2.IN16
+entrada[3] => Mux3.IN16
+entrada[3] => Mux4.IN16
+entrada[3] => Mux5.IN16
+entrada[3] => Mux6.IN16
+Salida[0] <= Mux6.DB_MAX_OUTPUT_PORT_TYPE
+Salida[1] <= Mux5.DB_MAX_OUTPUT_PORT_TYPE
+Salida[2] <= Mux4.DB_MAX_OUTPUT_PORT_TYPE
+Salida[3] <= Mux3.DB_MAX_OUTPUT_PORT_TYPE
+Salida[4] <= Mux2.DB_MAX_OUTPUT_PORT_TYPE
+Salida[5] <= Mux1.DB_MAX_OUTPUT_PORT_TYPE
+Salida[6] <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|pract10|BinA7seg:salidadisplay2
+entrada[0] => Mux0.IN19
+entrada[0] => Mux1.IN19
+entrada[0] => Mux2.IN19
+entrada[0] => Mux3.IN19
+entrada[0] => Mux4.IN19
+entrada[0] => Mux5.IN19
+entrada[0] => Mux6.IN19
+entrada[1] => Mux0.IN18
+entrada[1] => Mux1.IN18
+entrada[1] => Mux2.IN18
+entrada[1] => Mux3.IN18
+entrada[1] => Mux4.IN18
+entrada[1] => Mux5.IN18
+entrada[1] => Mux6.IN18
+entrada[2] => Mux0.IN17
+entrada[2] => Mux1.IN17
+entrada[2] => Mux2.IN17
+entrada[2] => Mux3.IN17
+entrada[2] => Mux4.IN17
+entrada[2] => Mux5.IN17
+entrada[2] => Mux6.IN17
+entrada[3] => Mux0.IN16
+entrada[3] => Mux1.IN16
+entrada[3] => Mux2.IN16
+entrada[3] => Mux3.IN16
+entrada[3] => Mux4.IN16
+entrada[3] => Mux5.IN16
+entrada[3] => Mux6.IN16
+Salida[0] <= Mux6.DB_MAX_OUTPUT_PORT_TYPE
+Salida[1] <= Mux5.DB_MAX_OUTPUT_PORT_TYPE
+Salida[2] <= Mux4.DB_MAX_OUTPUT_PORT_TYPE
+Salida[3] <= Mux3.DB_MAX_OUTPUT_PORT_TYPE
+Salida[4] <= Mux2.DB_MAX_OUTPUT_PORT_TYPE
+Salida[5] <= Mux1.DB_MAX_OUTPUT_PORT_TYPE
+Salida[6] <= Mux0.DB_MAX_OUTPUT_PORT_TYPE
+
+
